@@ -21,6 +21,7 @@ import { FormStatus } from '@defra/forms-model'
  *   meta: FormAdapterSubmissionMessageMetaSerialised
  *   data: FormAdapterSubmissionMessageData
  *   result: FormAdapterSubmissionMessageResult
+ *   publicRetrievalId: string
  * }} FormAdapterSubmissionMessagePayloadSerialised
  */
 
@@ -140,6 +141,7 @@ export function buildFormAdapterSubmissionMessagePayloadStub(
   partialFormAdapterSubmissionMessagePayload = {}
 ) {
   return {
+    publicRetrievalId: '3c9a1f2e-6b7d-4e58-9a01-b2c4d6e8f013',
     meta: buildFormAdapterSubmissionMessageMetaStub(),
     data: buildFormAdapterSubmissionMessageData(),
     result: buildFormAdapterSubmissionMessageResult(),
@@ -156,6 +158,7 @@ export function buildFormAdapterSubmissionMessagePayloadSerialisedStub(
   partialFormAdapterSubmissionMessagePayload = {}
 ) {
   return {
+    publicRetrievalId: '3c9a1f2e-6b7d-4e58-9a01-b2c4d6e8f013',
     meta: buildFormAdapterSubmissionMessageMetaSerialised(),
     data: buildFormAdapterSubmissionMessageData(),
     result: buildFormAdapterSubmissionMessageResult(),

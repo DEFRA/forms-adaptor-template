@@ -54,7 +54,8 @@ describe('events', () => {
       repeaters: {},
       files: {}
     }),
-    result: buildFormAdapterSubmissionMessageResult()
+    result: buildFormAdapterSubmissionMessageResult(),
+    publicRetrievalId: '3c9a1f2e-6b7d-4e58-9a01-b2c4d6e8f013'
   }
 
   describe('mapSubmissionEvents', () => {

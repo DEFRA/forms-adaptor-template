@@ -47,6 +47,7 @@ describe('events', () => {
     notificationEmail: 'info@example.com'
   }
   const formAdapterSubmission = {
+    publicRetrievalId: '3c9a1f2e-6b7d-4e58-9a01-b2c4d6e8f013',
     meta: buildFormAdapterSubmissionMessageMetaSerialised({
       ...formSubmissionMetaBase,
       schemaVersion: 1,
@@ -176,6 +177,7 @@ describe('events', () => {
 
     it('should handle a list of audit events', async () => {
       const expectedMapped1 = {
+        publicRetrievalId: '3c9a1f2e-6b7d-4e58-9a01-b2c4d6e8f013',
         data,
         meta: buildFormAdapterSubmissionMessageMetaStub(formSubmissionMetaBase),
         recordCreatedAt: expect.any(Date),
